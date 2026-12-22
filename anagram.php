@@ -1,7 +1,7 @@
 <?php
 function anagram($str)
 {
-    $gropus = [];
+    $groups = [];
     foreach ($str as $word) {
         $value = str_split($word);
         sort($value);
